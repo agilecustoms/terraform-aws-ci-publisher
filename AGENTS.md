@@ -17,7 +17,6 @@ IAM policy created by this module is used in *release* GitHub Action
 ## How it works
 
 - `dev.tf`: policy statements for dev-release (`dev = true`)
-- `testing.md`: manual checks of the dev-release policy against a real bucket
 
 ## Change together
 
