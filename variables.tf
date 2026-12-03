@@ -51,8 +51,8 @@ variable "s3_bucket_name" {
 
 variable "s3_dev_prefix" {
   type        = string
-  default     = "*/feature/"
-  description = "dev-release is a release from feature branch. Use this prefix equal to feature branch prefix to distinguish from normal releases"
+  default     = "*/feature-"
+  description = "S3 prefix of dev-releases: branch 'feature/abc' is released in '{repo}/feature-abc/', so it is a branch prefix with '-' instead of '/'"
 }
 
 variable "s3_prefix" {

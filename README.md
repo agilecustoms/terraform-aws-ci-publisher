@@ -134,7 +134,7 @@ resource "aws_iam_role_policy_attachment" "publisher" {
 | partition                | no       | aws        | AWS partition, e.g. aws, aws-cn, aws-us-gov                                                                                                                                      |
 | region                   | yes      |            | AWS region where all artifacts are stored (S3, ECR, CodeArtifact)                                                                                                                |
 | s3_bucket_name           | yes      |            | S3 bucket name where all artifacts are stored                                                                                                                                    |
-| s3_dev_prefix            | no       | */feature/ | dev-release is a release from feature branch. Use this prefix equal to feature branch prefix to distinguish from normal releases                                                 |
+| s3_dev_prefix            | no       | */feature- | S3 prefix of dev-releases: branch 'feature/abc' is released in '{repo}/feature-abc/', so it is a branch prefix with '-' instead of '/'                                           |
 | s3_prefix                | no       |            | Allows to narrow permissions only to certain path within a bucket, such as 'release/'. Should not be needed if you have a dedicated S3 bucket for artifacts. Ignored in dev mode |
 
 ### Outputs

@@ -137,7 +137,7 @@ run "dev" {
     condition = anytrue([for s in jsondecode(aws_iam_policy.publisher.policy).Statement :
       s.Effect == "Allow"
       && contains(flatten([s.Action]), "s3:PutObject")
-      && s.Resource == "arn:aws:s3:::acme-dist/*/feature/*"
+      && s.Resource == "arn:aws:s3:::acme-dist/*/feature-*"
       && try(s.Condition.StringEquals["s3:RequestObjectTag/Release"], null) == "false"
     ])
     error_message = "Dev policy must allow s3:PutObject only under s3_dev_prefix and only with tag Release=false"
