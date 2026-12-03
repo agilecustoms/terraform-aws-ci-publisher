@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.0.12](https://github.com/agilecustoms/terraform-aws-ci-publisher/compare/v2.0.11...v2.0.12) (2026-12-03)
+
+### Documentation
+
+* AGENTS.md says how changes reach users, placeholders rule moved to code-standards [skip ci] ([944b130](https://github.com/agilecustoms/terraform-aws-ci-publisher/commit/944b1307428c3d86e8970abdf225284731f04ce1))
+* AGENTS.md sections in rule 003 order [skip ci] ([2ef551c](https://github.com/agilecustoms/terraform-aws-ci-publisher/commit/2ef551c18e7c80abd40b6581cfa499aaa06524f7))
+* manual dev-release policy checks (testing.md) removed [skip ci] ([b93d336](https://github.com/agilecustoms/terraform-aws-ci-publisher/commit/b93d336069248281692832245f1d679a7e505df7))
+
+### Bug Fixes
+
+* s3_dev_prefix default */feature/ -> */feature-, it matches the path of dev-release ([0115f75](https://github.com/agilecustoms/terraform-aws-ci-publisher/commit/0115f75466e72cb2c80e129acdaa3211f3ca931c))
+
+
 ## [2.0.11](https://github.com/agilecustoms/terraform-aws-ci-publisher/compare/v2.0.10...v2.0.11) (2026-11-27)
 
 ### Documentation
