@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.13](https://github.com/agilecustoms/terraform-aws-ci-publisher/compare/v2.0.12...v2.0.13) (2026-12-16)
+
+### Dependencies update
+
+* release with GitHub App instead of PAT GH_PUBLIC_RELEASES_TOKEN ([c32c646](https://github.com/agilecustoms/terraform-aws-ci-publisher/commit/c32c6463e6491ece94f8446c4bd2469faf8a4a30))
+
+
 ## [2.0.12](https://github.com/agilecustoms/terraform-aws-ci-publisher/compare/v2.0.11...v2.0.12) (2026-12-03)
 
 ### Documentation
