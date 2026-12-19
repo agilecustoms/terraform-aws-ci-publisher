@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.17](https://github.com/agilecustoms/terraform-aws-ci-publisher/compare/v2.0.16...v2.0.17) (2026-12-19)
+
+### Miscellaneous
+
+* release@beta to test release v7 ([2e115c5](https://github.com/agilecustoms/terraform-aws-ci-publisher/commit/2e115c5798adf9aa27ca282c911b52fa80f78567))
+
+
 ## [2.0.16](https://github.com/agilecustoms/terraform-aws-ci-publisher/compare/v2.0.15...v2.0.16) (2026-12-19)
 
 ### Build System
