@@ -46,7 +46,7 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Release
-        uses: agilecustoms/release@beta
+        uses: agilecustoms/release@v6
         with:
           app-client-id: ${{ vars.RELEASE_APP_CLIENT_ID }}
           app-private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
