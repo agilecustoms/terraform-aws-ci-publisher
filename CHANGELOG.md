@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.15](https://github.com/agilecustoms/terraform-aws-ci-publisher/compare/v2.0.14...v2.0.15) (2026-12-19)
+
+### Build System
+
+* release@v6 instead of the beta channel ([1089bfc](https://github.com/agilecustoms/terraform-aws-ci-publisher/commit/1089bfc94cac21dedeabd1505481e04d2de09987))
+
+
 ## [2.0.14](https://github.com/agilecustoms/terraform-aws-ci-publisher/compare/v2.0.13...v2.0.14) (2026-12-18)
 
 ### Build System
