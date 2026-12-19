@@ -2,3 +2,4 @@
 branches:
   - main
   - { name: next, prerelease: beta, channel: beta }
+floating-tags: false # Terraform registry needs exact versions
