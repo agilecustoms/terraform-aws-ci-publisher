@@ -53,6 +53,7 @@ data "aws_iam_policy_document" "publisher_ecr" {
     effect = "Allow"
     actions = [
       "ecr:BatchCheckLayerAvailability",
+      "ecr:BatchGetImage", # docker push (Docker 29+) reads the pushed manifest back: HEAD /v2/{repo}/manifests/{digest}
       "ecr:CompleteLayerUpload",
       "ecr:InitiateLayerUpload",
       "ecr:PutImage",

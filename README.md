@@ -12,6 +12,7 @@ See GitHub Action [agilecustoms/release](https://github.com/agilecustoms/release
 The policy covers major types of artifact stores in AWS:
 - S3 for arbitrary binaries, policy allows `s3:PutObject` in specified S3 bucket
 - ECR for Docker images, policy allows `ecr:PutImage` in all ECR repos in the account
+  (and `ecr:BatchGetImage`: Docker 29+ reads the pushed manifest back)
 - CodeArtifact for software packages, policy allows `codeartifact:PublishPackageVersion` in specified
   CodeArtifact domain
 

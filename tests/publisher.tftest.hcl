@@ -30,6 +30,12 @@ run "defaults" {
     error_message = "S3 and ECR publish actions must be allowed"
   }
 
+  # Docker 29+ push reads the pushed manifest back (release-test P07: AccessDenied, push failed)
+  assert {
+    condition     = contains(flatten([for s in jsondecode(aws_iam_policy.publisher.policy).Statement : s.Action]), "ecr:BatchGetImage")
+    error_message = "docker push needs ecr:BatchGetImage"
+  }
+
   assert {
     condition = length([for a in flatten([for s in jsondecode(aws_iam_policy.publisher.policy).Statement : s.Action]) :
       a if startswith(a, "codeartifact:")
@@ -131,6 +137,11 @@ run "dev" {
       ["s3:DeleteObject", "ecr:BatchDeleteImage"]
     )) == 0
     error_message = "Dev policy must not allow deletes"
+  }
+
+  assert {
+    condition     = contains(flatten([for s in jsondecode(aws_iam_policy.publisher.policy).Statement : s.Action]), "ecr:BatchGetImage")
+    error_message = "docker push of a dev-release needs ecr:BatchGetImage too"
   }
 
   assert {
