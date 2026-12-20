@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.18](https://github.com/agilecustoms/terraform-aws-ci-publisher/compare/v2.0.17...v2.0.18) (2026-12-20)
+
+### Bug Fixes
+
+* allow ecr:BatchGetImage, docker push of Docker 29+ reads the manifest back ([e200c52](https://github.com/agilecustoms/terraform-aws-ci-publisher/commit/e200c525072c9135f53b55c5c47579368d479e4a))
+
+
 ## [2.0.17](https://github.com/agilecustoms/terraform-aws-ci-publisher/compare/v2.0.16...v2.0.17) (2026-12-19)
 
 ### Miscellaneous
