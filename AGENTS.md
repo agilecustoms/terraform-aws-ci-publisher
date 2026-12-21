@@ -24,7 +24,7 @@ IAM policy created by this module is used in *release* GitHub Action
 
 ## Development
 
-`make lint test-tf-validate test-tf`, all targets are in [Makefile](Makefile).
+`make lint-tf test-tf-validate test-tf`, all targets are in [Makefile](Makefile).
 `test-tf` runs `terraform test` (`tests/publisher.tftest.hcl`) with `command = plan` and a provider
 that skips AWS credentials
 
