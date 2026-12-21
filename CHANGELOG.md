@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.0.19](https://github.com/agilecustoms/terraform-aws-ci-publisher/compare/v2.0.18...v2.0.19) (2026-12-21)
+
+### Build System
+
+* lefthook.yml maps changed files to lint and test targets ([3b77cc7](https://github.com/agilecustoms/terraform-aws-ci-publisher/commit/3b77cc7a2443556bf40e4048ec280af4ecda18a5))
+* lint target renamed to lint-tf [skip ci] ([266ebd3](https://github.com/agilecustoms/terraform-aws-ci-publisher/commit/266ebd3e3e371179ea23bd654e9826681ee17af9))
+
+
 ## [2.0.18](https://github.com/agilecustoms/terraform-aws-ci-publisher/compare/v2.0.17...v2.0.18) (2026-12-20)
 
 ### Bug Fixes
