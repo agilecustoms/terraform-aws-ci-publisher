@@ -16,9 +16,6 @@ jobs:
       - name: Setup Terraform
         uses: hashicorp/setup-terraform@v4
 
-      - name: Terraform init
-        run: make deps-install
-
       - name: Setup TFLint
         uses: terraform-linters/setup-tflint@v6
         with:

@@ -1,2 +1,2 @@
 #!/bin/sh
-exec make lint-tf
+exec lefthook run lint
