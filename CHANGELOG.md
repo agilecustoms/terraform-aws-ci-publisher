@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.20](https://github.com/agilecustoms/terraform-aws-ci-publisher/compare/v2.0.19...v2.0.20) (2026-12-26)
+
+### Miscellaneous
+
+* release@v7 instead of the beta channel ([ae2aa5f](https://github.com/agilecustoms/terraform-aws-ci-publisher/commit/ae2aa5ffde67c99c08f6f569dd329372ff152442))
+
+
 ## [2.0.19](https://github.com/agilecustoms/terraform-aws-ci-publisher/compare/v2.0.18...v2.0.19) (2026-12-21)
 
 ### Build System
